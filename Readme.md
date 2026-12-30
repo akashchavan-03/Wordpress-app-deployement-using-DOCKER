@@ -1,4 +1,4 @@
-🐳 WordPress Two-Tier Deployment Using Docker on AWS EC2
+🐳 WordPress Two-Tier Deployment Using Docker on AWS EC2 
 =
 📘 Project Overview
 =
